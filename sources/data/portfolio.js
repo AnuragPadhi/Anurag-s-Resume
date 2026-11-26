@@ -17,7 +17,7 @@ export const profile = {
     resume: 'resume/Anurag-Padhi-Resume.pdf',
     resumeFileName: 'Anurag-Padhi-Resume.pdf',
     highlights: [
-        { value: '9.05', label: 'CGPA / 10' },
+        { value: '9.215', label: 'CGPA / 10' },
         { value: '4', label: 'Roles held' },
         { value: '100+', label: 'Candidates interviewed' },
         { value: '1st', label: 'ProdXPulse, 500+ teams' },
@@ -100,7 +100,7 @@ export const education = {
     place: 'Bengaluru',
     degree: 'Bachelor of Business Administration – Decision Science',
     duration: 'June 2024 – Expected June 2027',
-    cgpa: '9.05 / 10 (up to Semester 4)',
+    cgpa: '9.215 / 10 (up to Semester 5)',
     coursework: [ 'Business Statistics', 'Data Interpretation', 'Operations Research', 'Strategic Management', 'Organisational Behaviour', 'Decision Modelling' ],
     extra: {
         title: 'COIL International Learning Programme',

@@ -42,7 +42,7 @@ const items = [
     { file: 'projects/images/mitti-mantra.webp', eyebrow: 'Project · Agritech', title: 'Mitti Mantra', subtitle: 'AI-powered farm intelligence platform', badges: [ '1st Prize – ProdXPulse · 500+ participants' ], accent: '#7fd36b' },
 
     // Education & certifications
-    { file: 'lab/images/christ-university.webp', eyebrow: 'Education', title: 'Christ University', subtitle: 'BBA Decision Science · 2024 – 2027', badges: [ 'CGPA 9.05 / 10' ], accent: '#5390ff' },
+    { file: 'lab/images/christ-university.webp', eyebrow: 'Education', title: 'Christ University', subtitle: 'BBA Decision Science · 2024 – 2027', badges: [ 'CGPA 9.215 / 10' ], accent: '#5390ff' },
     { file: 'lab/images/coil.webp', eyebrow: 'International programme', title: 'COIL', subtitle: 'Collaborative project with Baylor University, USA', badges: [ 'Global business exposure' ], accent: '#5390ff' },
     { file: 'lab/images/people-analytics.webp', eyebrow: 'Certification', title: 'People Analytics', subtitle: 'Fundamentals of People Analytics', accent: '#b65fff' },
     { file: 'lab/images/cloud-computing.webp', eyebrow: 'Certification', title: 'Cloud Computing', subtitle: 'Introduction to Cloud Computing', accent: '#b65fff' },
